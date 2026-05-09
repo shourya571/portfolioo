@@ -1,0 +1,135 @@
+/* ===== BASIC RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafc;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.header {
+  background: rgb(43, 42, 42);
+  color: #fff;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+.nav-links li {
+  margin-left: 1.5rem;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: #c8c0c0;
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, rgb(2, 2, 2), #2e2d2d);
+  color: #fff;
+}
+.hero-content h1 {
+  font-size: 2.5rem;
+}
+.hero-content span {
+  color: #8e8484;
+}
+.hero-content p {
+  margin-top: 1rem;
+  max-width: 600px;
+}
+.btn {
+  background: #6c6969;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  margin-top: 1.5rem;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn:hover {
+  background: #2e2d2d;
+}
+
+/* ===== SECTION STYLING ===== */
+.section {
+  padding: 5rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+.section h2 {
+  text-align: center;
+  color: rgb(2, 2, 2);
+  margin-bottom: 2rem;
+}
+.edu-card, .work-card {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+.project-list li {
+  margin: 0.5rem 0;
+}
+.contact-section p {
+  text-align: center;
+}
+footer {
+  background: rgb(2, 2, 2);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: rgb(2, 2, 2);
+    width: 100%;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+}
